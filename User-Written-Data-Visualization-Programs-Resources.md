@@ -1,4 +1,4 @@
-# Programs written by @wbuchanan
+# Programs written by [@wbuchanan](http://github.com/wbuchanan)
 - [brewscheme](https://github.com/wbuchanan/brewscheme)
 
     `brewscheme` is more like a toolkit than a single program/command.  There are several different utilities that we'll discuss during the session that you can use to create more effective data visualizations more efficiently.
